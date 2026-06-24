@@ -1,0 +1,6 @@
+2026-06-24 06:04:43 | PORT_SCAN | 127.0.0.1 | 16 ports in 2s
+2026-06-24 06:52:02 | PING_FLOOD | 127.0.0.1 | 21 pings in 2s
+2026-06-24 07:31:58 | SYN_FLOOD | 127.0.0.1 | 26 SYN packets in 2s
+2026-06-24 07:31:58 | PORT_SCAN | 127.0.0.1 | 16 ports in 2s
+2026-06-24 08:36:32 | SYN_FLOOD | 127.0.0.1 | 26 SYN packets in 2s
+2026-06-24 08:36:32 | PORT_SCAN | 127.0.0.1 | 16 ports in 2s
